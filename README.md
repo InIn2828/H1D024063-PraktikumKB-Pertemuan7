@@ -1,1 +1,0 @@
-# H1D024063-PraktikumKB-Pertemuan7
